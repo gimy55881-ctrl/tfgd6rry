@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAY BY DAY - Web AR</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body { margin: 0; width: 100vw; height: 100vh; overflow: hidden; background-color: #f4f1ea; }
+    model-viewer { width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <model-viewer
+    src="./model.glb"
+    skybox-image="./bg.jpg"
+    environment-image="./bg.jpg"
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+    camera-controls
+    autoplay
+    shadow-intensity="1"
+    alt="불균형한 일상 속의 균형 AR 작품">
+  </model-viewer>
+</body>
+</html>
